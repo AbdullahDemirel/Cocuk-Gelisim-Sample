@@ -1,4 +1,14 @@
-# Çocuk Gelişim — Flutter Mobil Uygulaması
+![Çocuk Gelişim — Oyunla keşfet, eğlenerek öğren.](assets/readme-banner-teal.png)
+
+[Google Play'de görüntüle](https://play.google.com/store/apps/details?id=com.abdullahdemirel.cocukgelisimi) · [Ekran görüntüleri](#ekran-görüntüleri) · [Kod örneği](lib/safety_module_sample.dart)
+
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
+![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
+![Provider](https://img.shields.io/badge/State_Management-Provider-546E7A?style=flat)
+![Material 3](https://img.shields.io/badge/UI-Material_3-6750A4?style=flat)
+
+# Çocuk Gelişim
 
 Çocuk Gelişim, 2–8 yaş aralığındaki çocukların eğlenerek öğrenmesini desteklemek için Flutter ve Dart ile geliştirdiğim Android eğitim uygulamasıdır. Uygulama; günlük öğrenme planlarını, eğitici içerikleri, oyunları, sesli masalları ve ebeveyn takip araçlarını tek bir yapıda bir araya getirir.
 
