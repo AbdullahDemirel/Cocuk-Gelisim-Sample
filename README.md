@@ -1,7 +1,5 @@
 ![Çocuk Gelişim — Oyunla keşfet, eğlenerek öğren.](assets/readme-banner-teal.png)
 
-[Google Play'de görüntüle](https://play.google.com/store/apps/details?id=com.abdullahdemirel.cocukgelisimi) · [Ekran görüntüleri](#ekran-görüntüleri) · [Kod örneği](lib/safety_module_sample.dart)
-
 ![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat&logo=flutter&logoColor=white)
 ![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat&logo=dart&logoColor=white)
 ![Android](https://img.shields.io/badge/Android-3DDC84?style=flat&logo=android&logoColor=white)
